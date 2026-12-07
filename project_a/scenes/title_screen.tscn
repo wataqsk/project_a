@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://ceyf27448vcpm"]
+
+[ext_resource type="Theme" uid="uid://cmvgl5qbq8ovo" path="res://project_a/art/title_theme.tres" id="1_052px"]
+[ext_resource type="PackedScene" uid="uid://b0wkq4tnwngwo" path="res://project_a/scenes/play_button.tscn" id="1_dgh8j"]
+[ext_resource type="Script" uid="uid://cxhnfd4lt6au3" path="res://project_a/scenes/play_button.gd" id="3_q1njl"]
+
+[sub_resource type="Theme" id="Theme_53dan"]
+
+[node name="TitleScreen" type="Control" unique_id=1307409165]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_052px")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=274035223]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=687008124]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_052px")
+
+[node name="Title" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=2117761719]
+layout_mode = 2
+theme = SubResource("Theme_53dan")
+theme_type_variation = &"RichTextLabelTitle"
+bbcode_enabled = true
+text = "[wave]From Beyond"
+fit_content = true
+autowrap_mode = 0
+
+[node name="PlayButton" parent="PanelContainer/VBoxContainer" unique_id=2004839797 instance=ExtResource("1_dgh8j")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("3_q1njl")
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/PlayButton" to="PanelContainer/VBoxContainer/PlayButton" method="_on_pressed"]

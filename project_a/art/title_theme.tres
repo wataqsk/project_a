@@ -1,0 +1,62 @@
+[gd_resource type="Theme" format=3 uid="uid://cmvgl5qbq8ovo"]
+
+[ext_resource type="StyleBox" uid="uid://d37dlfoqu714m" path="res://project_a/art/title_style_box_flat.tres" id="1_0b5to"]
+[ext_resource type="FontFile" uid="uid://6th00ij5j1uo" path="res://project_a/fonts/Alice_in_Wonderland_3.ttf" id="2_afwvh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_afwvh"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+metadata/_live_palette_bindings = {
+"bg_color": "53wvu"
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojjcr"]
+bg_color = Color(1, 0.6862745, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+metadata/_live_palette_bindings = {
+"bg_color": "53wvu"
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0g7kx"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+metadata/_live_palette_bindings = {
+"bg_color": "53wvu"
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_38dbc"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+metadata/_live_palette_bindings = {
+"bg_color": "53wvu"
+}
+
+[resource]
+default_font = ExtResource("2_afwvh")
+Button/colors/font_pressed_color = Color(0, 0, 0, 1)
+Button/font_sizes/font_size = 50
+Button/styles/focus = SubResource("StyleBoxFlat_afwvh")
+Button/styles/hover = SubResource("StyleBoxFlat_ojjcr")
+Button/styles/normal = SubResource("StyleBoxFlat_0g7kx")
+Button/styles/pressed = SubResource("StyleBoxFlat_38dbc")
+PanelContainer/styles/panel = ExtResource("1_0b5to")
+RichTextLabel/colors/default_color = Color(1, 1, 1, 1)
+RichTextLabelTitle/base_type = &"RichTextLabel"
+RichTextLabelTitle/font_sizes/normal_font_size = 128
+VBoxContainer/constants/separation = 16

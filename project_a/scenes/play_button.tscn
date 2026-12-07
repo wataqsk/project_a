@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b0wkq4tnwngwo"]
+
+[ext_resource type="Theme" uid="uid://cmvgl5qbq8ovo" path="res://project_a/art/title_theme.tres" id="1_1r6f0"]
+
+[node name="PlayButton" type="Button" unique_id=2004839797]
+custom_minimum_size = Vector2(300, 100)
+theme = ExtResource("1_1r6f0")
+theme_type_variation = &"FlatButton"
+text = "DESTROY"

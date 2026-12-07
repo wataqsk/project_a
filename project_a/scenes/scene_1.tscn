@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://wuov3qqkqij8"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_kw8s1"]
+size = Vector2(1600, 900)
+
+[node name="Main" type="Node2D" unique_id=1926715827]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=758751579]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1495653064]
+mesh = SubResource("QuadMesh_kw8s1")
