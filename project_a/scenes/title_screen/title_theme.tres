@@ -1,0 +1,16 @@
+[gd_resource type="Theme" format=3 uid="uid://cmvgl5qbq8ovo"]
+
+[ext_resource type="StyleBox" uid="uid://b1nn5m6htyi7w" path="res://project_a/scenes/title_screen/title_style_box_flat.tres" id="1_y5wnt"]
+[ext_resource type="FontFile" uid="uid://6th00ij5j1uo" path="res://project_a/fonts/Alice_in_Wonderland_3.ttf" id="2_ye6gh"]
+
+[resource]
+default_font = ExtResource("2_ye6gh")
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 0.6862745, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 50
+PanelContainer/styles/panel = ExtResource("1_y5wnt")
+RichTextLabel/colors/default_color = Color(1, 1, 1, 1)
+RichTextLabelTitle/base_type = &"RichTextLabel"
+RichTextLabelTitle/font_sizes/normal_font_size = 128
+VBoxContainer/constants/separation = 16

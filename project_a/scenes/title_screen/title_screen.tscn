@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ceyf27448vcpm"]
 
-[ext_resource type="Theme" uid="uid://cmvgl5qbq8ovo" path="res://project_a/art/title_theme.tres" id="1_052px"]
-[ext_resource type="PackedScene" uid="uid://b0wkq4tnwngwo" path="res://project_a/scenes/play_button.tscn" id="1_dgh8j"]
-[ext_resource type="Script" uid="uid://cxhnfd4lt6au3" path="res://project_a/scenes/play_button.gd" id="3_q1njl"]
+[ext_resource type="Theme" uid="uid://cmvgl5qbq8ovo" path="res://project_a/scenes/title_screen/title_theme.tres" id="1_052px"]
+[ext_resource type="PackedScene" uid="uid://b0wkq4tnwngwo" path="res://project_a/scenes/title_screen/title_play_button.tscn" id="1_dgh8j"]
+[ext_resource type="Script" uid="uid://cxhnfd4lt6au3" path="res://project_a/scenes/title_screen/title_play_button.gd" id="3_q1njl"]
 
 [sub_resource type="Theme" id="Theme_53dan"]
 
@@ -22,6 +22,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_052px")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=687008124]
 layout_mode = 2
@@ -42,6 +43,7 @@ autowrap_mode = 0
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+text = "Play"
 script = ExtResource("3_q1njl")
 
 [connection signal="pressed" from="PanelContainer/VBoxContainer/PlayButton" to="PanelContainer/VBoxContainer/PlayButton" method="_on_pressed"]
