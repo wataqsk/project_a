@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://3re2r4knr2km"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_obmwb"]
+font_size = 32
+
+[node name="DialogueManager" type="CanvasLayer" unique_id=11969618]
+
+[node name="Dialoguebox" type="Control" parent="." unique_id=1662207500]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="Dialoguebox" unique_id=655962590]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="DialogueTree" type="Label" parent="Dialoguebox" unique_id=1388103989]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "This is the dialogue text."
+label_settings = SubResource("LabelSettings_obmwb")
+autowrap_mode = 3
