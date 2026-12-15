@@ -1,0 +1,10 @@
+[gd_resource type="Theme" format=3 uid="uid://3aiyhyyqt54y"]
+
+[ext_resource type="StyleBox" uid="uid://b65vkwtqoxt0h" path="res://project_a/scenes/scene_01/scene_01_style_box_flat.tres" id="1_r5oe4"]
+[ext_resource type="FontFile" uid="uid://drefrwajoyamm" path="res://project_a/fonts/fraunces.ttf" id="2_inatk"]
+
+[resource]
+default_font = ExtResource("2_inatk")
+PanelContainer/styles/panel = ExtResource("1_r5oe4")
+RichTextLabel/colors/default_color = Color(1, 1, 1, 1)
+RichTextLabel/font_sizes/normal_font_size = 82

@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://6th00ij5j1uo"
-path="res://.godot/imported/Alice_in_Wonderland_3.ttf-5a945d9b311b9b683a8016c8a5223ddb.fontdata"
+uid="uid://drefrwajoyamm"
+path="res://.godot/imported/fraunces.ttf-79da71f7db3ee97c544b28664b65fbf2.fontdata"
 
 [deps]
 
-source_file="res://project_a/fonts/Alice_in_Wonderland_3.ttf"
-dest_files=["res://.godot/imported/Alice_in_Wonderland_3.ttf-5a945d9b311b9b683a8016c8a5223ddb.fontdata"]
+source_file="res://project_a/fonts/fraunces.ttf"
+dest_files=["res://.godot/imported/fraunces.ttf-79da71f7db3ee97c544b28664b65fbf2.fontdata"]
 
 [params]
 

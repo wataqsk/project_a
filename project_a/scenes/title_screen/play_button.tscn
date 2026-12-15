@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dvac2p0h3kkwn"]
+
+[ext_resource type="Script" uid="uid://cxhnfd4lt6au3" path="res://project_a/scenes/title_screen/title_play_button.gd" id="1_2xio2"]
+
+[node name="PlayButton" type="Button" unique_id=1605900038]
+offset_right = 40.0
+offset_bottom = 40.0
+text = "Play"
+script = ExtResource("1_2xio2")

@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://wuov3qqkqij8"]
+
+[ext_resource type="Theme" uid="uid://3aiyhyyqt54y" path="res://project_a/scenes/scene_01/scene_01_theme.tres" id="1_lecw2"]
+
+[node name="Scene01" type="Node2D" unique_id=1926715827]
+
+[node name="Menu" type="Control" parent="." unique_id=2089796207]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Menu" unique_id=66523457]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1600.0
+offset_bottom = 900.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_lecw2")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Menu/PanelContainer" unique_id=1244965176]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_lecw2")
+bbcode_enabled = true
+text = "[tornado radius=10.0 freq=1.0 connected=1]THANK YOU FOR PLAYING!"
+fit_content = true
+autowrap_mode = 0

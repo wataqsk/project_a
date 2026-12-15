@@ -1,10 +1,26 @@
 [gd_scene format=3 uid="uid://ceyf27448vcpm"]
 
 [ext_resource type="Theme" uid="uid://cmvgl5qbq8ovo" path="res://project_a/scenes/title_screen/title_theme.tres" id="1_052px"]
-[ext_resource type="PackedScene" uid="uid://b0wkq4tnwngwo" path="res://project_a/scenes/title_screen/title_play_button.tscn" id="1_dgh8j"]
-[ext_resource type="Script" uid="uid://cxhnfd4lt6au3" path="res://project_a/scenes/title_screen/title_play_button.gd" id="3_q1njl"]
+[ext_resource type="PackedScene" uid="uid://dvac2p0h3kkwn" path="res://project_a/scenes/title_screen/play_button.tscn" id="2_xkhwo"]
+[ext_resource type="StyleBox" uid="uid://b1nn5m6htyi7w" path="res://project_a/scenes/title_screen/title_style_box_flat.tres" id="2_xmr1i"]
 
-[sub_resource type="Theme" id="Theme_53dan"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y5wnt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ye6gh"]
+
+[sub_resource type="Theme" id="Theme_xkhwo"]
+Button/colors/font_hover_color = Color(1, 0.6862745, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 50
+Button/styles/normal = SubResource("StyleBoxEmpty_y5wnt")
+Button/styles/pressed = SubResource("StyleBoxEmpty_ye6gh")
+PanelContainer/styles/panel = ExtResource("2_xmr1i")
+RichTextLabel/colors/default_color = Color(1, 1, 1, 1)
+RichTextLabelSubtitle/base_type = &"RichTextLabel"
+RichTextLabelSubtitle/font_sizes/normal_font_size = 32
+RichTextLabelTitle/base_type = &"RichTextLabel"
+RichTextLabelTitle/font_sizes/normal_font_size = 128
+VBoxContainer/constants/separation = -4
 
 [node name="TitleScreen" type="Control" unique_id=1307409165]
 layout_mode = 3
@@ -30,20 +46,39 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 theme = ExtResource("1_052px")
 
-[node name="Title" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=2117761719]
-layout_mode = 2
-theme = SubResource("Theme_53dan")
-theme_type_variation = &"RichTextLabelTitle"
-bbcode_enabled = true
-text = "[wave]From Beyond"
-fit_content = true
-autowrap_mode = 0
-
-[node name="PlayButton" parent="PanelContainer/VBoxContainer" unique_id=2004839797 instance=ExtResource("1_dgh8j")]
+[node name="VBoxContainer2" type="VBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=982107641]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-text = "Play"
-script = ExtResource("3_q1njl")
+theme = SubResource("Theme_xkhwo")
+
+[node name="Title" type="RichTextLabel" parent="PanelContainer/VBoxContainer/VBoxContainer2" unique_id=2117761719]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_052px")
+theme_type_variation = &"RichTextLabelTitle"
+bbcode_enabled = true
+text = "[tornado radius=10.0 freq=1.0 connected=1]PROJECT_A"
+fit_content = true
+autowrap_mode = 0
+
+[node name="Subtitle" type="RichTextLabel" parent="PanelContainer/VBoxContainer/VBoxContainer2" unique_id=1008264777]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_052px")
+theme_type_variation = &"RichTextLabelSubtitle"
+text = "FROM BEYOND"
+fit_content = true
+autowrap_mode = 0
+
+[node name="PlayButton" parent="PanelContainer/VBoxContainer" unique_id=1605900038 instance=ExtResource("2_xkhwo")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_052px")
+theme_type_variation = &"FlatButton"
+text = "PLAY"
 
 [connection signal="pressed" from="PanelContainer/VBoxContainer/PlayButton" to="PanelContainer/VBoxContainer/PlayButton" method="_on_pressed"]
