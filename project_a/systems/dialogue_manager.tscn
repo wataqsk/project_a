@@ -1,25 +1,31 @@
 [gd_scene format=3 uid="uid://3re2r4knr2km"]
 
 [ext_resource type="Script" uid="uid://bom5x5xv6xnks" path="res://project_a/systems/dialogue_manager.gd" id="1_2k15o"]
+[ext_resource type="FontFile" uid="uid://drefrwajoyamm" path="res://project_a/fonts/fraunces.ttf" id="2_btufq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_obmwb"]
-font_size = 32
+font = ExtResource("2_btufq")
+font_size = 20
+font_color = Color(0.8039216, 0.08627451, 0.18431373, 1)
+outline_size = 4
+outline_color = Color(1, 0.6862745, 0, 1)
 
 [node name="DialogueManager" type="CanvasLayer" unique_id=11969618]
 process_mode = 3
 script = ExtResource("1_2k15o")
 
 [node name="DialogueBox" type="Control" parent="." unique_id=1662207500]
-custom_minimum_size = Vector2(0, 200)
 layout_mode = 3
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -200.0
+offset_left = 74.99988
+offset_top = -225.0
+offset_right = -75.00012
+offset_bottom = -50.0
 grow_horizontal = 2
 grow_vertical = 0
-metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect" type="ColorRect" parent="DialogueBox" unique_id=655962590]
 layout_mode = 1
@@ -31,11 +37,15 @@ grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
 [node name="DialogueText" type="Label" parent="DialogueBox" unique_id=1388103989]
-custom_minimum_size = Vector2(200, 0)
+custom_minimum_size = Vector2(1, 1)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = 15.0
+offset_right = -25.0
+offset_bottom = -15.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "This is the dialogue text."
